@@ -49,7 +49,7 @@ export default function HomePage() {
             {
               title: "Paw Ritual",
               description: "Targeted pad trim, deep conditioning balm, and smooth nail clipping for ₹499.",
-              imageSrc: "https://img.b2bpic.net/free-photo/dog-comp-near-toy-collar_23-2147799880.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/dog-comp-near-toy-collar_23-2147799880.jpg?_wi=1",
               imageAlt: "dog collar and grooming brushes"
             },
             {
@@ -59,7 +59,7 @@ export default function HomePage() {
               imageAlt: "professional groomer blow drying dog"
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/dog-comp-near-toy-collar_23-2147799880.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/dog-comp-near-toy-collar_23-2147799880.jpg?_wi=2"
           imageAlt="dog collar and grooming brushes"
           cta={{
             text: "Book a Visit",
